@@ -7,3 +7,4 @@
 * <a href="https://github.com/90felipe09/Bixo-aMuDi/wiki/Intera%C3%A7%C3%A3o">Interação</a>
 * <a href="https://github.com/90felipe09/Bixo-aMuDi/wiki/Movimenta%C3%A7%C3%A3o">Movimentação</a>
 * <a href="https://github.com/90felipe09/Bixo-aMuDi/wiki/Sensoriamento">Sensoriamento</a>
+* <a href="https://github.com/90felipe09/Bixo-aMuDi/wiki/Galeria-de-Fotos">Galeria de Fotos</a>
