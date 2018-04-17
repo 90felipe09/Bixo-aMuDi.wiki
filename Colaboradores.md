@@ -12,7 +12,7 @@ O projeto conta com a colaboração de diversas pessoas e aqui podemos acompanha
 ## Luciana Marques
 > ""
 ## Matheus Andrade
-> "Qual a sua opinião sobre Cheddar ser um derivado de petróleo?"
+> "_Qual a sua opinião sobre Cheddar ser um derivado de petróleo?_"
 ## Pietro Santana
 > ""
 ## Raquel de Andrade
